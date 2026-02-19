@@ -1,0 +1,8 @@
+opencv-python
+numpy
+PySide6
+ultralytics
+facenet-pytorch
+torch
+torchvision
+psycopg2-binary
